@@ -12,7 +12,9 @@ async function getCharacters() {
   let characters = ''
   data.results.forEach(element => {
     characters += `<li>
-      ${element.name}
+      <a href="detail.html#${element.id}" title="Ver detalhes de ${element.name}">
+        ${element.name}
+      </a>
       <img src="${element.image}" alt="${element.name}"/>
     </li>`
   });
